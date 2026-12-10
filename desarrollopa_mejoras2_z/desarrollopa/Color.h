@@ -17,6 +17,12 @@ public:
 		this->blue = blueArgument;
 		this->alpha = alphaArgument;
 	}
+	Color(float redArgument, float greenArgument, float blueArgument)
+	{
+		this->red = redArgument;
+		this->green = greenArgument;
+		this->blue = blueArgument;
+	}
 
 	inline float GetRed() { return this->red; }
 	inline float GetGreen() { return this->green; }

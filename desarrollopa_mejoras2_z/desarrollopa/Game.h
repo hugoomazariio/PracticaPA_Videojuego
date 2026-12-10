@@ -8,6 +8,7 @@
 #include "Scene.h"
 #include "Triangle.h"
 #include "ModelLoader.h"
+#include "MaterialModelLoader.h"
 #include "Text.h"
 #include <chrono>
 

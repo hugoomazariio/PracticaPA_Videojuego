@@ -12,7 +12,7 @@ using namespace std;
 class ModelLoader
 {
 
-private:
+protected:
 	Model model;
 	float scale;
 
@@ -36,6 +36,11 @@ public:
 	ModelLoader() :maxX(0), maxY(0), maxZ(0), minX(0), minY(0), minZ(0)
 	{
 		this->scale = 1.0;
+	}
+
+	ModelLoader(float scaleArgument) :maxX(0), maxY(0), maxZ(0), minX(0), minY(0), minZ(0)
+	{
+		this->scale = scaleArgument;
 	}
 
 	void LoadModel(const string& filePath);

@@ -137,6 +137,10 @@
     <ClCompile Include="Display.cpp" />
     <ClCompile Include="FirstPersonCamera.cpp" />
     <ClCompile Include="Game.cpp" />
+    <ClCompile Include="Material.cpp" />
+    <ClCompile Include="MaterialModel.cpp" />
+    <ClCompile Include="MaterialModelLoader.cpp" />
+    <ClCompile Include="MaterialTriangle.cpp" />
     <ClCompile Include="Model.cpp" />
     <ClCompile Include="ModelLoader.cpp" />
     <ClCompile Include="Scene.cpp" />
@@ -157,6 +161,10 @@
     <ClInclude Include="Display.h" />
     <ClInclude Include="FirstPersonCamera.h" />
     <ClInclude Include="Game.h" />
+    <ClInclude Include="Material.h" />
+    <ClInclude Include="MaterialModel.h" />
+    <ClInclude Include="MaterialModelLoader.h" />
+    <ClInclude Include="MaterialTriangle.h" />
     <ClInclude Include="Model.h" />
     <ClInclude Include="ModelLoader.h" />
     <ClInclude Include="Scene.h" />
@@ -166,6 +174,7 @@
     <ClInclude Include="Text.h" />
     <ClInclude Include="Torus.h" />
     <ClInclude Include="Triangle.h" />
+    <ClInclude Include="Util.h" />
     <ClInclude Include="Vector3D.h" />
   </ItemGroup>
   <ItemGroup>

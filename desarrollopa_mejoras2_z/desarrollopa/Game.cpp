@@ -97,6 +97,16 @@ void Game::ProcessKeyPressed(unsigned char key, int px, int py)
 		model3->Paint(Color(0.9, 0.9, 0.1, 1));
 		this->activeScene->AddGameObject(model3);
 
+		MaterialModelLoader* materialLoader = new MaterialModelLoader("..\\3dModels\\");
+		MaterialModel* taxi = new MaterialModel();
+		materialLoader->LoadModel("..\\3dModels\\Taxi.obj");
+		*taxi = materialLoader->GetMaterialModel();
+		taxi->SetPosition(Vector3D(0, 5, 1));
+		taxi->SetOrientationSpeed(Vector3D(0.3, 0.9, 0.1));
+		this->activeScene->AddGameObject(taxi);
+
+		materialLoader->Clear();
+
 	}
 	else if (key == 'p' || key == 'P')
 	{
@@ -116,6 +126,8 @@ void Game::ProcessKeyPressed(unsigned char key, int px, int py)
 		text->SetColor(Color(0, 0, 0, 1));
 		text->SetSpeed(Vector3D(0.04, 0, 0.0));
 		this->activeScene->AddGameObject(text);
+
+
 	}
 	else
 	{

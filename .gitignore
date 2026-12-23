@@ -1,32 +1,69 @@
-# Prerequisites
-*.d
+# --- Carpeta oculta y configuración local de Visual Studio ---
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vc.db
+*.VC.db
+*.opendb
+*.VC.VC.opendb
+ipch/
+*.aps
+*.ncb
+*.sdf
+*.cache
+*.idb
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# --- Carpetas de salida de compilación ---
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Bb]uild/
+[Bb]in/
+[Oo]ut/
+[Oo]bj/
+bld/
 
-# Precompiled Headers
-*.gch
+# --- Archivos intermedios de compilación y depuración ---
+*.ilk
+*.meta
+*.iobj
+*.ipdb
+*.pdb
 *.pch
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlog
+*.log
+*.lastbuildstate
+*.unsuccessfulbuild
+*.exp
+*.tmp
+*.tmp_proj
+*.tlb
+*.tli
+*.tlh
+*.vspscc
+*.vssscc
+*.pidb
+*.scc
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# --- Archivos del sistema operativo ---
+Thumbs.db
+desktop.ini
+.DS_Store
 
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
+# --- Entregables pesados (evita superar el límite de 100 MB de GitHub) ---
+*.zip
+*.7z
+*.rar
+*.mp4
+*.mkv
+*.mov

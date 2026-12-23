@@ -44,7 +44,7 @@ public:
 		camera->SetPosition(Vector3D(boundary.GetX() / 2, boundary.GetY() / 2, boundary.GetZ() * 4));
 	}
 
-	~Scene()
+	virtual ~Scene()
 	{
 		for (Solid* obj : gameObjects)
 		{
@@ -64,11 +64,11 @@ public:
 
 	void AddGameObject(Solid* gameObject);
 
-	void Init();
-	void Render();
-	void Update(const float& time);
-	void ProcessKeyPressed(unsigned char key, int px, int py);
-	void ProcessMouseMovement(int x, int y);
-	void ProcessMouseClicked(int button, int state, int x, int y);
+	virtual void Init();
+	virtual void Render();
+	virtual void Update(const float& time);
+	virtual void ProcessKeyPressed(unsigned char key, int px, int py);
+	virtual void ProcessMouseMovement(int x, int y);
+	virtual void ProcessMouseClicked(int button, int state, int x, int y);
 };
 

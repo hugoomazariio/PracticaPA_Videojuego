@@ -2,6 +2,7 @@
 #include <iostream>
 #include <fstream>
 
+
 void Game::Init()
 {
 	cout << "[GAME] Init..." << endl;

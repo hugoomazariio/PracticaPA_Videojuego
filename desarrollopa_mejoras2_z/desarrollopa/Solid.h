@@ -30,6 +30,8 @@ public:
 		isAffectedByGravity(false)
 	{}
 
+	virtual ~Solid() = default; // Destruye el objeto completo (por defecto)
+
 	
 	inline Vector3D GetPosition() { return this->position; }
 	inline Vector3D GetSpeed() { return this->speed; }

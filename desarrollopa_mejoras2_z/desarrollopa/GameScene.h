@@ -1,6 +1,7 @@
 #pragma once
 #include "Scene.h"
 
+// Clase que describe el comportamiento de todas las pantallas. Hereda de Scene
 class GameScene :
     public Scene
 {  

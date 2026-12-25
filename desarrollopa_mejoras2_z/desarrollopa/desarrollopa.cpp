@@ -35,6 +35,7 @@ void initGraphics()
     glEnable(GL_LIGHTING);
     glEnable(GL_LIGHT0);
     glEnable(GL_COLOR_MATERIAL);
+    glEnable(GL_NORMALIZE);
     glClearColor(RED, GREEN, BLUE, ALPHA);
     glEnable(GL_BLEND);  // Habilitar blending
     glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);  // Configurar blending

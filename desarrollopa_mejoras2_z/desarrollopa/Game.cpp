@@ -1,8 +1,9 @@
 #include "Game.h"
+#include "Board.h"
 #include <iostream>
 #include <fstream>
 
-// DEPURACIÓN -- PARA PROBAR EL CAMBIO DE ESCENAS: CUANDO TENGAMOS MENÚ
+// DEPURACIÓN -- PARA PROBAR EL CAMBIO DE ESCENAS: CUANDO TENGAMOS MENÚ SE ELIMINAN
 class PantallaB : public GameScene
 {
 public:
@@ -20,10 +21,25 @@ class PantallaA : public GameScene
 public:
 	PantallaA()
 	{
-		Text* text = new Text("Pantalla A");
-		text->SetPosition(Vector3D(5, 4, 0));
-		text->SetColor(Color(0, 0, 0, 1));
-		this->AddGameObject(text);
+		// DIBUJAMOS EL TABLERO
+		Board board(5, 9, this->GetBoundary().GetX(), this->GetBoundary().GetY());
+
+		for (int row = 0; row < board.GetRows(); row++) { // Recorremos las filas
+			for (int column = 0; column < board.GetColumns(); column++) { // Recorremos las columnas
+				Cuboid* cell = new Cuboid(); // Creamos una celda
+				cell->SetLength(1.4); // 7(alto de tablero) / 5(filas)
+				cell->SetHeight(1.2); // 14(ancho de tablero) / 9(columnas)
+				cell->SetWidth(0.1);
+				cell->SetPosition(board.GetCellPosition(row, column));
+				cell->SetColor(Color(0.2, 0.7, 0.2, 1));
+
+				if (row == 0 && column == 0) { // Si 
+					cell->SetColor(Color(0.9, 0.1, 0.1, 1));
+				}
+
+				this->AddGameObject(cell);
+			}
+		}
 	}
 
 	void ProcessKeyPressed(unsigned char key, int px, int py) override
@@ -34,8 +50,7 @@ public:
 		}
 	}
 };
-
-
+// ------ DEPURACIÓN -- ELIMINAR HASTA AQUI
 
 void Game::Init()
 {

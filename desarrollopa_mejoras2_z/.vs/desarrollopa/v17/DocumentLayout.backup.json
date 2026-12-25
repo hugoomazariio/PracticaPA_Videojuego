@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Board.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\Board.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Board.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\Board.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -26,17 +26,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Game.cpp",
               "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp",
               "RelativeDocumentMoniker": "desarrollopa\\Game.cpp",
               "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp",
               "RelativeToolTip": "desarrollopa\\Game.cpp",
-              "ViewState": "AgIAABUAAAAAAAAAAAAgwCMAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwCwAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-23T16:08:35.896Z",
               "IsPinned": true,
@@ -50,7 +50,7 @@
               "RelativeDocumentMoniker": "desarrollopa\\Game.h",
               "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h",
               "RelativeToolTip": "desarrollopa\\Game.h",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-23T17:36:13.285Z",
               "IsPinned": true,
@@ -58,13 +58,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Board.h",
               "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Board.h",
               "RelativeDocumentMoniker": "desarrollopa\\Board.h",
-              "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Board.h*",
-              "RelativeToolTip": "desarrollopa\\Board.h*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Board.h",
+              "RelativeToolTip": "desarrollopa\\Board.h",
+              "ViewState": "AgIAABYAAAAAAAAAAAApwBQAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-25T19:17:52.599Z",
               "IsPinned": true,
@@ -76,13 +76,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Board.cpp",
               "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Board.cpp",
               "RelativeDocumentMoniker": "desarrollopa\\Board.cpp",
-              "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Board.cpp*",
-              "RelativeToolTip": "desarrollopa\\Board.cpp*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Board.cpp",
+              "RelativeToolTip": "desarrollopa\\Board.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-25T19:35:48.563Z",
               "EditorCaption": ""

@@ -1,5 +1,11 @@
 #pragma once
 #include "Vector3D.h"
+#include <vector>
+//DEPURACIÓN #include "Plant.h"
+
+using namespace std;
+
+class Plant;
 
 // Clase que describe el tablero de juego
 class Board
@@ -9,6 +15,7 @@ class Board
 		int nColumns; // Número de columnas del tablero
 		float cellWidth; // Ancho de columna
 		float cellHeight; // Alto de columna
+		vector<vector<Plant*>> cells; // Casillas del tablero: [fila][columna]
 
 	public:
 		// CONSTRUCTOR: Calcula las dimesiones de una celda del tablero
@@ -22,13 +29,17 @@ class Board
 
 			this->cellWidth = cellW;
 			this->cellHeight = cellH;
+			this->cells = vector<vector<Plant*>>(numRows, vector<Plant*>(numCol, nullptr));
 		}
 
 		// GETTERS
 		inline int GetRows() { return this->nRows; }
 		inline int GetColumns() { return this->nColumns; }
-
-		// Calcula la posición de la celda en el tablero
-		Vector3D GetCellPosition(int row, int column) const;
+				
+		Vector3D GetCellPosition(int row, int column) const; // Calcula la posición de la celda en el tablero
+		bool IsCellFree(int row, int column) const; // Indica si la celda está libre (no hay planta)
+		Plant* GetPlant(int row, int column) const; // Devuelve una planta en la celda
+		void PlacePlant(Plant* plantToPlace, int row, int column); // Coloca la planta en la celda
+		void RemovePlant(int row, int column); // Quita la planta de la celda
 };
 

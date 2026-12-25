@@ -12,3 +12,21 @@ Vector3D Board::GetCellPosition(int row, int column) const{
 
 	return cellPos;
 }
+
+bool Board::IsCellFree(int row, int column) const{
+	return (this->cells[row][column] == nullptr) ;
+}
+
+Plant* Board::GetPlant(int row, int column) const{
+	return this->cells[row][column];
+}
+
+void Board::PlacePlant(Plant* plantToPlace, int row, int column){
+	if (IsCellFree(row, column)) {
+		this->cells[row][column] = plantToPlace;
+	}
+}
+
+void Board::RemovePlant(int row, int column) {
+	this->cells[row][column] = nullptr;
+}

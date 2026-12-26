@@ -19,7 +19,7 @@ void MaterialModel::Render()
 	glRotatef(GetOrientation().GetX(), 1.0, 0.0, 0.0);
 	glRotatef(GetOrientation().GetY(), 0.0, 1.0, 0.0);
 	glRotatef(GetOrientation().GetZ(), 0.0, 0.0, 1.0);
-	for (MaterialTriangle triangle : this->triangles)
+	for (MaterialTriangle& triangle : this->triangles)
 	{
 		triangle.Render();
 	}

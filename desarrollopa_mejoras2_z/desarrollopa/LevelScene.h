@@ -2,6 +2,7 @@
 #include "GameScene.h"
 #include "Board.h"
 
+// Clase que describe la pantalla del nivel de juego. Hereda de GameScene
 class LevelScene : public GameScene
 {
 	private:

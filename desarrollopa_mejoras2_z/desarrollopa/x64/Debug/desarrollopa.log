@@ -1,5 +1,4 @@
-﻿  Board.cpp
-  Game.cpp
+﻿  Game.cpp
 C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
   (compilando archivo de origen "Game.cpp")
   
@@ -50,6 +49,16 @@ C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\de
 C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Game.cpp(71,47): warning C4244:         [
 C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Game.cpp(71,47): warning C4244:             _Rep=__int64
 C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Game.cpp(71,47): warning C4244:         ]
+  GamEntity.cpp
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "GamEntity.cpp")
+  
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "GamEntity.cpp")
+  
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "GamEntity.cpp")
+  
   LevelScene.cpp
 C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
   (compilando archivo de origen "LevelScene.cpp")
@@ -90,5 +99,15 @@ C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\de
 C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(19,36): warning C4305: 'argumento': truncamiento de 'double' a 'float'
 C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(19,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
 C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(19,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  MaterialModel.cpp
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MaterialModel.cpp")
+  
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MaterialModel.cpp")
+  
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MaterialModel.cpp")
+  
   Generando código...
   desarrollopa.vcxproj -> C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\x64\Debug\desarrollopa.exe

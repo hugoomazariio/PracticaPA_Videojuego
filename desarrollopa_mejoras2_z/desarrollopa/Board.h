@@ -35,6 +35,8 @@ class Board
 		// GETTERS
 		inline int GetRows() { return this->nRows; }
 		inline int GetColumns() { return this->nColumns; }
+		inline float GetCellWidth() const { return this->cellWidth; }
+		inline float GetCellHeight() const { return this->cellHeight; }
 				
 		Vector3D GetCellPosition(int row, int column) const; // Calcula la posición de la celda en el tablero
 		bool IsCellFree(int row, int column) const; // Indica si la celda está libre (no hay planta)

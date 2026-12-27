@@ -1,6 +1,6 @@
 #include "Zombie.h"
 
-const float ZOMBIE_SPEED = 0.1f; //velocidad del zombie
+const float ZOMBIE_SPEED = 0.005f; //velocidad del zombie
 const int BITE_WAIT = 60; //actualizaciones entre mordiscos 
 
 

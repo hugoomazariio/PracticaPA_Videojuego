@@ -9,7 +9,7 @@ private:
 	int biteCounter; //lo que lleva esperando para morder a las plantas 
 
 public:
-	//constructor con el dibujo, sitio ,tamaño, vida, daño y fila 
+	//constructor con el dibujo, posicion ,tamaño, vida, daño y fila 
 	Zombie(Solid* modelArgument, Vector3D positionArgument, Vector3D sizeArgument, int healthArgument, int damageArgument, int rowArgument);
 
 	inline int GetRow() {

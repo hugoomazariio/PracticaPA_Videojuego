@@ -150,6 +150,7 @@
     <ClCompile Include="ModelLoader.cpp" />
     <ClCompile Include="Plant.cpp" />
     <ClCompile Include="ProducerPlant.cpp" />
+    <ClCompile Include="Projectile.cpp" />
     <ClCompile Include="Scene.cpp" />
     <ClCompile Include="Solid.cpp" />
     <ClCompile Include="Sphere.cpp" />
@@ -158,6 +159,7 @@
     <ClCompile Include="Torus.cpp" />
     <ClCompile Include="Triangle.cpp" />
     <ClCompile Include="Vector3D.cpp" />
+    <ClCompile Include="Zombie.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Board.h" />
@@ -181,6 +183,7 @@
     <ClInclude Include="ModelLoader.h" />
     <ClInclude Include="Plant.h" />
     <ClInclude Include="ProducerPlant.h" />
+    <ClInclude Include="Projectile.h" />
     <ClInclude Include="Scene.h" />
     <ClInclude Include="Solid.h" />
     <ClInclude Include="Sphere.h" />
@@ -190,6 +193,7 @@
     <ClInclude Include="Triangle.h" />
     <ClInclude Include="Util.h" />
     <ClInclude Include="Vector3D.h" />
+    <ClInclude Include="Zombie.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />

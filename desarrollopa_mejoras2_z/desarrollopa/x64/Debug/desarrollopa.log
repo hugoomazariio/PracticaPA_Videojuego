@@ -1,35 +1,557 @@
-﻿  ProducerPlant.cpp
-F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+﻿  Board.cpp
+  Camera.cpp
+  Character.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Camera.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Camera.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Camera.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Character.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Character.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Character.cpp")
+  
+  Color.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Color.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Color.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Color.cpp")
+  
+  Cube.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cube.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cube.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cube.cpp")
+  
+  Cuboid.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cuboid.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cuboid.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cuboid.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,28): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cuboid.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,41): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cuboid.cpp")
+  
+  Cylinder.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cylinder.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cylinder.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cylinder.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cylinder.h(13,57): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Cylinder.cpp")
+  
+  desarrollopa.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Teapot.h(11,17): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,28): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,41): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Torus.h(13,24): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Torus.h(13,45): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cylinder.h(13,57): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(23,63): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(30,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(31,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(33,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(34,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\GameScene.h(19,30): warning C4553: "==": el resultado de la expresión no se usa. ¿Quiso decir "="?
+  (compilando archivo de origen "desarrollopa.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\desarrollopa.cpp(16,22): warning C4305: 'inicializando': truncamiento de 'double' a 'GLclampf'
+  Display.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Display.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Display.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Display.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,28): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Display.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,41): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Display.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(22,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(25,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(26,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(27,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(28,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(34,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(37,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(45,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(46,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(50,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(53,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(54,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(60,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(63,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(70,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(81,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(82,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(83,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(84,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(99,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(100,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Display.cpp(111,144): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  FirstPersonCamera.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "FirstPersonCamera.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "FirstPersonCamera.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "FirstPersonCamera.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(23,63): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "FirstPersonCamera.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(30,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "FirstPersonCamera.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(31,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "FirstPersonCamera.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(33,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "FirstPersonCamera.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(34,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "FirstPersonCamera.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.cpp(5,21): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.cpp(6,21): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.cpp(39,18): warning C4244: 'argumento': conversión de 'int' a 'const float'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.cpp(40,18): warning C4244: 'argumento': conversión de 'int' a 'const float'; posible pérdida de datos
+  Game.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Teapot.h(11,17): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,28): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,41): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Torus.h(13,24): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Torus.h(13,45): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cylinder.h(13,57): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(23,63): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(30,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(31,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(33,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(34,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\GameScene.h(19,30): warning C4553: "==": el resultado de la expresión no se usa. ¿Quiso decir "="?
+  (compilando archivo de origen "Game.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Game.cpp(71,47): warning C4244: '=': conversión de '_Rep' a 'long'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Game.cpp(71,47): warning C4244:         with
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Game.cpp(71,47): warning C4244:         [
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Game.cpp(71,47): warning C4244:             _Rep=__int64
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Game.cpp(71,47): warning C4244:         ]
+  GameEntity.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "GameEntity.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "GameEntity.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "GameEntity.cpp")
+  
+  GameScene.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "GameScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "GameScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "GameScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(23,63): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "GameScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(30,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "GameScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(31,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "GameScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(33,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "GameScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(34,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "GameScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,28): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "GameScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,41): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "GameScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\GameScene.h(19,30): warning C4553: "==": el resultado de la expresión no se usa. ¿Quiso decir "="?
+  (compilando archivo de origen "GameScene.cpp")
+  
+  LevelScene.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "LevelScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "LevelScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "LevelScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(23,63): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "LevelScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(30,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "LevelScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(31,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "LevelScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(33,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "LevelScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(34,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "LevelScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,28): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "LevelScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,41): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "LevelScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\GameScene.h(19,30): warning C4553: "==": el resultado de la expresión no se usa. ¿Quiso decir "="?
+  (compilando archivo de origen "LevelScene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(13,19): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(17,36): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(17,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(19,36): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(19,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(19,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  Material.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Material.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Material.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Material.cpp")
+  
+  MaterialModel.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MaterialModel.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MaterialModel.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MaterialModel.cpp")
+  
+  MaterialModelLoader.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MaterialModelLoader.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MaterialModelLoader.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MaterialModelLoader.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MaterialModelLoader.cpp(91,14): warning C4244: 'argumento': conversión de 'double' a 'S'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MaterialModelLoader.cpp(91,14): warning C4244:         with
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MaterialModelLoader.cpp(91,14): warning C4244:         [
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MaterialModelLoader.cpp(91,14): warning C4244:             S=float
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MaterialModelLoader.cpp(91,14): warning C4244:         ]
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MaterialModelLoader.cpp(90,34): warning C4244: 'argumento': conversión de 'double' a 'S'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MaterialModelLoader.cpp(90,34): warning C4244:         with
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MaterialModelLoader.cpp(90,34): warning C4244:         [
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MaterialModelLoader.cpp(90,34): warning C4244:             S=float
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MaterialModelLoader.cpp(90,34): warning C4244:         ]
+  MaterialTriangle.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MaterialTriangle.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MaterialTriangle.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MaterialTriangle.cpp")
+  
+  Model.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Model.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Model.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Model.cpp")
+  
+  ModelLoader.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "ModelLoader.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "ModelLoader.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "ModelLoader.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(110,14): warning C4244: 'argumento': conversión de 'double' a 'S'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(110,14): warning C4244:         with
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(110,14): warning C4244:         [
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(110,14): warning C4244:             S=float
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(110,14): warning C4244:         ]
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(109,14): warning C4244: 'argumento': conversión de 'double' a 'S'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(109,14): warning C4244:         with
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(109,14): warning C4244:         [
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(109,14): warning C4244:             S=float
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(109,14): warning C4244:         ]
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(108,14): warning C4244: 'argumento': conversión de 'double' a 'S'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(108,14): warning C4244:         with
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(108,14): warning C4244:         [
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(108,14): warning C4244:             S=float
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\ModelLoader.cpp(108,14): warning C4244:         ]
+  Generando código...
+  Compilando...
+  Plant.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Plant.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Plant.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Plant.cpp")
+  
+  ProducerPlant.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
   (compilando archivo de origen "ProducerPlant.cpp")
   
-F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
   (compilando archivo de origen "ProducerPlant.cpp")
   
-F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
   (compilando archivo de origen "ProducerPlant.cpp")
   
-F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(23,63): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(23,63): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
   (compilando archivo de origen "ProducerPlant.cpp")
   
-F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(30,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(30,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
   (compilando archivo de origen "ProducerPlant.cpp")
   
-F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(31,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(31,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
   (compilando archivo de origen "ProducerPlant.cpp")
   
-F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(33,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(33,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
   (compilando archivo de origen "ProducerPlant.cpp")
   
-F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(34,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(34,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
   (compilando archivo de origen "ProducerPlant.cpp")
   
-F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,28): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,28): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
   (compilando archivo de origen "ProducerPlant.cpp")
   
-F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,41): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,41): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
   (compilando archivo de origen "ProducerPlant.cpp")
   
-F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\GameScene.h(19,30): warning C4553: "==": el resultado de la expresión no se usa. ¿Quiso decir "="?
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\GameScene.h(19,30): warning C4553: "==": el resultado de la expresión no se usa. ¿Quiso decir "="?
   (compilando archivo de origen "ProducerPlant.cpp")
   
-  desarrollopa.vcxproj -> F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\x64\Debug\desarrollopa.exe
+  Scene.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(23,63): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(30,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(31,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(33,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(34,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,28): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,41): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Scene.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Scene.cpp(98,20): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Scene.cpp(107,17): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Scene.cpp(114,18): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Scene.cpp(122,19): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  Solid.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Solid.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Solid.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Solid.cpp")
+  
+  Sphere.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Sphere.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Sphere.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Sphere.cpp")
+  
+  Teapot.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Teapot.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Teapot.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Teapot.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Teapot.h(11,17): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Teapot.cpp")
+  
+  Text.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Text.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Text.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Text.cpp")
+  
+  Torus.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Torus.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Torus.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Torus.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Torus.h(13,24): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Torus.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Torus.h(13,45): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Torus.cpp")
+  
+  Triangle.cpp
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Triangle.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Triangle.cpp")
+  
+C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "Triangle.cpp")
+  
+  Vector3D.cpp
+  Generando código...
+  desarrollopa.vcxproj -> C:\PracticaPA_Videojuego\desarrollopa_mejoras2_z\x64\Debug\desarrollopa.exe

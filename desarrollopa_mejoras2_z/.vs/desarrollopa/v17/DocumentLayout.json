@@ -1,17 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\",
+  "WorkspaceRootPath": "F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameEntity.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\GameEntity.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameEntity.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\GameEntity.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GamEntity.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\GamEntity.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -22,31 +26,30 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Game.cpp",
-              "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp",
+              "DocumentMoniker": "F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp",
               "RelativeDocumentMoniker": "desarrollopa\\Game.cpp",
-              "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp",
+              "ToolTip": "F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp",
               "RelativeToolTip": "desarrollopa\\Game.cpp",
               "ViewState": "AgIAABsAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-23T16:08:35.896Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Game.h",
-              "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h",
+              "DocumentMoniker": "F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h",
               "RelativeDocumentMoniker": "desarrollopa\\Game.h",
-              "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h",
+              "ToolTip": "F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h",
               "RelativeToolTip": "desarrollopa\\Game.h",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-23T17:36:13.285Z",
               "IsPinned": true,
@@ -58,13 +61,26 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameEntity.cpp",
+              "DocumentMoniker": "F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameEntity.cpp",
+              "RelativeDocumentMoniker": "desarrollopa\\GameEntity.cpp",
+              "ToolTip": "F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameEntity.cpp",
+              "RelativeToolTip": "desarrollopa\\GameEntity.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-27T11:48:07.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "GamEntity.h",
-              "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GamEntity.h",
-              "RelativeDocumentMoniker": "desarrollopa\\GamEntity.h",
-              "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GamEntity.h",
-              "RelativeToolTip": "desarrollopa\\GamEntity.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBQAAAAAAAAAAAAAAA==",
+              "Title": "GameEntity.h",
+              "DocumentMoniker": "F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameEntity.h",
+              "RelativeDocumentMoniker": "desarrollopa\\GameEntity.h",
+              "ToolTip": "F:\\_UNIVERSIDAD\\Segundo\\ProgramacionAvanzada\\Practicas\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameEntity.h",
+              "RelativeToolTip": "desarrollopa\\GameEntity.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-26T11:03:29.32Z",
               "EditorCaption": ""

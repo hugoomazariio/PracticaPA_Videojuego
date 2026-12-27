@@ -1,11 +1,11 @@
-﻿  Character.cpp
+﻿  Plant.cpp
 F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
-  (compilando archivo de origen "Character.cpp")
+  (compilando archivo de origen "Plant.cpp")
   
 F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
-  (compilando archivo de origen "Character.cpp")
+  (compilando archivo de origen "Plant.cpp")
   
 F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
-  (compilando archivo de origen "Character.cpp")
+  (compilando archivo de origen "Plant.cpp")
   
   desarrollopa.vcxproj -> F:\_UNIVERSIDAD\Segundo\ProgramacionAvanzada\Practicas\PracticaPA_Videojuego\desarrollopa_mejoras2_z\x64\Debug\desarrollopa.exe

@@ -15,8 +15,8 @@ class GameEntity : public Solid
 
         // MÉTODOS DE ACCESO
         inline bool IsActive() { return this->active; }
-        inline void Deactivaet() { this->active = false; }
-        inline Vector3D getSize() { return this->size; }
+        inline void Deactivate() { this->active = false; }
+        inline Vector3D GetSize() { return this->size; }
 
         bool CollidesWith(GameEntity& other); // Detecta si se solapan dos cajas
 

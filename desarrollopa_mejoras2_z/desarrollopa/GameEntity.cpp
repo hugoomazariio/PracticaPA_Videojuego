@@ -22,8 +22,8 @@ bool GameEntity::CollidesWith(GameEntity& other) {
 	// Copiamos los vectores a variables locales para poder usar GetX(), GetY(), GetZ()
 	Vector3D myPosition = this->GetPosition(); // Mi posición
 	Vector3D otherPosition = other.GetPosition(); // La otra posición
-	Vector3D mySize = this->getSize(); // Mi tamaño
-	Vector3D otherSize = other.getSize(); // El otro tamaño
+	Vector3D mySize = this->GetSize(); // Mi tamaño
+	Vector3D otherSize = other.GetSize(); // El otro tamaño
 
 	// Dos cajas se solapan en un eje si la distancia entre sus centros es menor
 	// que la suma de sus medias medidas

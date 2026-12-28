@@ -21,13 +21,13 @@ LevelScene::LevelScene() : GameScene(), board(5, 9, this->GetBoundary().GetX(), 
 	this->plantModel = plantCuboid;
 
 	// DEPURACIÓN: un girasol en la fila 2, columna 0
-	Vector3D position = this->board.GetCellPosition(2, 0); // 1. Dónde va
+	Vector3D position = this->board.GetCellPosition(2, 6); // Dónde va
 	position.SetZ(0.5);
 
-	Plant* sunflower = new ProducerPlant(this->plantModel, position, Vector3D(0.8, 0.8, 0.8), 100, 50, 2, 0, 25, 300); // 2. La creamos
+	Plant* sunflower = new ProducerPlant(this->plantModel, position, Vector3D(0.8, 0.8, 0.8), 100, 50, 2, 6, 25, 300); //La creamos
 
-	this->plants.push_back(sunflower);           // 3. A la lista: se dibuja y actúa
-	this->board.PlacePlant(sunflower, 2, 0);     // 4. Al tablero: ocupa su casilla
+	this->plants.push_back(sunflower);           //A la lista: se dibuja y actúa
+	this->board.PlacePlant(sunflower, 2, 6);     //Al tablero: ocupa su casilla
 }
 
 LevelScene::~LevelScene() {
@@ -66,6 +66,7 @@ void LevelScene::createLawn() {
 
 void LevelScene::AddSuns(int amount) {
 	this->suns += amount;
+	cout << suns << endl;
 }
 
 bool LevelScene::SpendSuns(int cost) {
@@ -77,14 +78,52 @@ bool LevelScene::SpendSuns(int cost) {
 }
 
 void LevelScene::spawnZombie() {
-	int row = rand() % this->board.GetRows(); // Elegimos una fila al azar
-	
+	//int row = rand() % this->board.GetRows(); // Elegimos una fila al azar
+	int row = 2;
 	Vector3D position = this->board.GetCellPosition(row, 0); // Colocamos el zombie en la fila elegida
 	position.SetX(this->GetBoundary().GetX()); // Colocamos el zombie a la derecha del tablero
 	position.SetZ(0.5); // Lo colocamos encima de las celdas
 	this->zombies.push_back(new Zombie(this->zombieModel, position, Vector3D(0.8, 1.2, 0.8), 100, 20, row)); // Lo añadimos al vector
 
 	this->zombiesToSpawn--; 
+}
+
+Plant* LevelScene::findPlantInFront(Zombie& zombie) {
+	for (Plant* plant : this->plants) {
+		if (zombie.CollidesWith(*plant)) { return plant; } // Si alguna planta colisiona con un zombie, se devuelve esa planta
+	}
+
+	return nullptr; // Sino, ninguna planta choca con un zombie
+}
+
+void LevelScene::updateZombies(const float& time) {
+	for (Zombie* zombie : this->zombies) {
+		Plant* plant = this->findPlantInFront(*zombie);
+		if (plant != nullptr) { zombie->Bite(*plant); } // Si se detecta colisión con una planta, el zombie la muerde
+		else { zombie->Walk(); } // Si no se detecta colisión, el zombie sigue caminando
+
+		zombie->Update(time, this->GetGravity());
+	}
+}
+
+void LevelScene::removeDead() {
+	for (int i = (int)this->plants.size() - 1; i >= 0; i--) { // Recorremos el vector de plantas AL REVÉS
+		Plant* plant = this->plants[i];
+		if (!plant->IsActive()) { // Si la planta no está activa
+			this->board.RemovePlant(plant->GetRow(), plant->GetColumn()); // Libera la casilla
+			delete plant; // Borra la planta
+			this->plants.erase(this->plants.begin() + i); // Se saca la planta de la lista
+		}
+	}
+
+	for (int i = (int)this->zombies.size() - 1; i >= 0; i--) { // Ídem para el vector de zombies
+		Zombie* zombie = this->zombies[i];
+		if (!zombie->IsActive()) {
+			// Los zombies no ocupan celdas del tablero; caminan constantemente
+			delete zombie;
+			this->zombies.erase(this->zombies.begin() + i);
+		}
+	}
 }
 
 void LevelScene::Render(){
@@ -112,11 +151,11 @@ void LevelScene::Update(const float& time){
 		}
 	}
 
-	for (Zombie* zombie : this->zombies) { // Llamamos al método Update de todos los zombies del vector
-		zombie->Update(time, this->GetGravity());
-	}
+	this->updateZombies(time); // Bucle de actualización de los zombies
 
 	for (Plant* plant : this->plants) { // Llamamos al método Render de todas las plantas del vector
 		plant->Act(*this, time);
 	}
+
+	this->removeDead();
 }

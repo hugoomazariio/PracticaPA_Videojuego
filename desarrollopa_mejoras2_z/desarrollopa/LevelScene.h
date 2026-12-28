@@ -27,6 +27,9 @@ class LevelScene : public GameScene
 		// Métodos
 		void createLawn(); // Crea las casillas del cesped
 		void spawnZombie(); // Añade un zombie al tablero de juego
+		Plant* findPlantInFront(Zombie& zombie); // Encuentra la planta que el zombie tiene delante
+		void updateZombies(const float& time); // Decide si cada zombie muere o camina
+		void removeDead(); // Elimina lo que ha muerto
 
 	public:
 		// CONSTRUCTOR

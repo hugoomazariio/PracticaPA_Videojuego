@@ -1,5 +1,6 @@
 #include "LevelScene.h"
 #include "ProducerPlant.h"
+#include "Cube.h"
 
 LevelScene::LevelScene() : GameScene(), board(5, 9, this->GetBoundary().GetX(), this->GetBoundary().GetY()) {
 	this->createLawn();
@@ -20,14 +21,20 @@ LevelScene::LevelScene() : GameScene(), board(5, 9, this->GetBoundary().GetX(), 
 	plantCuboid->SetColor(Color(0.3, 0.4, 0.7, 1));
 	this->plantModel = plantCuboid;
 
+	// Creamos un cubo para el proyectil
+	Cube* projectileCube = new Cube();
+	projectileCube->SetSize(0.3);
+	projectileCube->SetColor(Color(0.7, 0.2, 0.2, 1));
+	this->projectileModel = projectileCube;
+
 	// DEPURACIÓN: un girasol en la fila 2, columna 0
-	Vector3D position = this->board.GetCellPosition(2, 6); // Dónde va
+	Vector3D position = this->board.GetCellPosition(2, 0); // Dónde va
 	position.SetZ(0.5);
 
-	Plant* sunflower = new ProducerPlant(this->plantModel, position, Vector3D(0.8, 0.8, 0.8), 100, 50, 2, 6, 25, 300); //La creamos
+	Plant* sunflower = new ProducerPlant(this->plantModel, position, Vector3D(0.8, 0.8, 0.8), 100, 50, 2, 0, 25, 300); //La creamos
 
 	this->plants.push_back(sunflower);           //A la lista: se dibuja y actúa
-	this->board.PlacePlant(sunflower, 2, 6);     //Al tablero: ocupa su casilla
+	this->board.PlacePlant(sunflower, 2, 0);     //Al tablero: ocupa su casilla
 }
 
 LevelScene::~LevelScene() {
@@ -35,13 +42,18 @@ LevelScene::~LevelScene() {
 		delete zombie;
 	}
 
-	for (Plant* plant : this->plants) { // Eliminamos todos los zombies del vector
+	for (Plant* plant : this->plants) { // Ídem para los zombies
 		delete plant;
 	}
 
-	// Eliminamos los vectores
+	for (Projectile* projectile : this->projectiles) { // Ídem para los proyectiles
+		delete projectile;
+	}
+
+	// Eliminamos los modelos
 	delete this->zombieModel;
 	delete this->plantModel;
+	delete this->projectileModel;
 }
 
 void LevelScene::createLawn() {
@@ -77,9 +89,19 @@ bool LevelScene::SpendSuns(int cost) {
 	return false;
 }
 
+void LevelScene::AddProjectile(Vector3D position, int damage, int row) {
+	this->projectiles.push_back(new Projectile(this->projectileModel, position, Vector3D(0.3, 0.3, 0.3), damage, row));
+}
+
+bool LevelScene::HasZombieInRow(int row) {
+	for (Zombie* zombie : this->zombies) {
+		if (zombie->GetRow() == row) { return true; } // Si la fila del proyectil coincide con la fila de un zombie, pueden colisionar
+	}
+	return false;
+}
+
 void LevelScene::spawnZombie() {
-	//int row = rand() % this->board.GetRows(); // Elegimos una fila al azar
-	int row = 2;
+	int row = rand() % this->board.GetRows(); // Elegimos una fila al azar
 	Vector3D position = this->board.GetCellPosition(row, 0); // Colocamos el zombie en la fila elegida
 	position.SetX(this->GetBoundary().GetX()); // Colocamos el zombie a la derecha del tablero
 	position.SetZ(0.5); // Lo colocamos encima de las celdas
@@ -106,6 +128,20 @@ void LevelScene::updateZombies(const float& time) {
 	}
 }
 
+void LevelScene::updateProjectiles(const float& time) {
+	for (Projectile* projectile : this->projectiles) {
+		projectile->Update(time, this->GetGravity()); // Avanza
+
+		for (Zombie* zombie : this->zombies) {
+			projectile->Hit(*zombie); // Si choca, hace daño y se desactiva
+		}
+
+		if (projectile->GetPosition().GetX() > this->GetBoundary().GetX()) { // Si el proyectil ha salido del tablero, se elimina
+			projectile->Deactivate();
+		}
+	}
+}
+
 void LevelScene::removeDead() {
 	for (int i = (int)this->plants.size() - 1; i >= 0; i--) { // Recorremos el vector de plantas AL REVÉS
 		Plant* plant = this->plants[i];
@@ -124,6 +160,15 @@ void LevelScene::removeDead() {
 			this->zombies.erase(this->zombies.begin() + i);
 		}
 	}
+
+	for (int i = (int)this->projectiles.size() - 1; i >= 0; i--) { // Ídem para el vector de proyectiles
+		Projectile* projectile = this->projectiles[i];
+		if (!projectile->IsActive()) {
+			// Los proyectiles no ocupan celdas del tablero; avanzan constantemente
+			delete projectile;
+			this->projectiles.erase(this->projectiles.begin() + i);
+		}
+	}
 }
 
 void LevelScene::Render(){
@@ -136,6 +181,10 @@ void LevelScene::Render(){
 
 	for (Plant* plant : this->plants) { // Llamamos al método Render de todas las plantas del vector
 		plant->Render();
+	}
+
+	for (Projectile* projectile : this->projectiles) { // Llamamos al método Render de tods los projectiles del vector
+		projectile->Render();
 	}
 }
 
@@ -157,5 +206,15 @@ void LevelScene::Update(const float& time){
 		plant->Act(*this, time);
 	}
 
+	this->updateProjectiles(time);
+
 	this->removeDead();
+}
+
+void LevelScene::ProcessKeyPressed(unsigned char key, int px, int py) {
+	if(key == 'G' || key == 'g') {
+		Vector3D position = this->board.GetCellPosition(2, 0);
+		position.SetZ(0.5);
+		this->AddProjectile(position, 20, 2);
+	}
 }

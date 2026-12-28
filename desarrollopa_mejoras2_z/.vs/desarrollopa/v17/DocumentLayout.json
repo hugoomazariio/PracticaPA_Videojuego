@@ -11,6 +11,10 @@
       "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\LevelScene.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Board.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\Board.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -21,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +38,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Game.cpp",
               "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp",
               "RelativeDocumentMoniker": "desarrollopa\\Game.cpp",
@@ -52,13 +52,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "Game.h",
               "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h",
               "RelativeDocumentMoniker": "desarrollopa\\Game.h",
               "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h",
               "RelativeToolTip": "desarrollopa\\Game.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACwAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-23T17:36:13.285Z",
               "IsPinned": true,
@@ -76,7 +76,7 @@
               "RelativeDocumentMoniker": "desarrollopa\\LevelScene.h",
               "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\LevelScene.h",
               "RelativeToolTip": "desarrollopa\\LevelScene.h",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAACAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACIAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-28T11:29:32.644Z",
               "EditorCaption": ""
@@ -89,27 +89,27 @@
               "RelativeDocumentMoniker": "desarrollopa\\LevelScene.cpp",
               "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\LevelScene.cpp",
               "RelativeToolTip": "desarrollopa\\LevelScene.cpp",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAowBkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAYwGkAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-28T10:34:00.168Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Board.h",
               "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Board.h",
               "RelativeDocumentMoniker": "desarrollopa\\Board.h",
               "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Board.h",
               "RelativeToolTip": "desarrollopa\\Board.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-28T10:52:40.794Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Plant.cpp",
               "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Plant.cpp",
               "RelativeDocumentMoniker": "desarrollopa\\Plant.cpp",

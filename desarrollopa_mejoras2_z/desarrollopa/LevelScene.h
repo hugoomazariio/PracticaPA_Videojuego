@@ -11,7 +11,7 @@
 class LevelScene : public GameScene
 {
 	private:
-		const int ZOMBIE_INTERVAL = 300;
+		const int TOTAL_WAVES = 3; 
 
 		Board board; // La escena de juego tiene un tablero
 
@@ -19,17 +19,22 @@ class LevelScene : public GameScene
 		vector<Plant*> plants; // Vector de plantas en el nivel
 		vector<Zombie*> zombies; // Vector de zombies en el nivel
 		vector<Projectile*> projectiles; // Vector de proyectiles en el nivel
-		Solid* zombieModel; // modelo del zombie; el mismo para todos
-		Solid* projectileModel;
+		Solid* zombieModel; // modelo del zombie normal
+		Solid* coneZombieModel; // Modelo de zombie con cono
+		Solid* projectileModel; // modelo de proyectil
 		Solid* plantModel; // modelo de la planta
 		int suns = 150; // Cantidad de soles
 
 		float zombieTimer = 0; // Contador para el Update 
-		int zombiesToSpawn = 10; // Zombies que quedan por salir para ganar la partida
+
+		// Control de oleadas
+		int currentWave = 0; // Oleada actual
+		int wavePoints = 0; // Puntos que determinan la dificultad de la oleada
+		float nextSpawnTime = 300; // Cuanto falta para el siguiente zombie
 
 		// Métodos
 		void createLawn(); // Crea las casillas del cesped
-		void spawnZombie(); // Añade un zombie al tablero de juego
+		void spawnZombie(bool hasCone); // Añade un zombie de un tipo (con cono o sin cono) al tablero de juego
 		Plant* findPlantInFront(Zombie& zombie); // Encuentra la planta que el zombie tiene delante
 		void updateZombies(const float& time); // Decide si cada zombie muere o camina
 		void updateProjectiles(const float& time); // Decide que sucede con cada proyectil
@@ -38,6 +43,12 @@ class LevelScene : public GameScene
 		bool hasLost(); // Indica si se ha perdido la partida
 		bool hasWon(); // Indica si se ha ganado la partida
 		void checkGameOver(); // Comprueba las condiciones de victoria y derrota
+
+		void startNextWave(); // Empieza la nueva oleada
+		void spawnRandomZombie(); // Añade un zombie de tipo aleatorio a la oleada, en función de la dificultad
+		void updateWaves(const float& time); // Actualización de la oleada
+
+		Solid* createBoxModel(float width, float height, float depth, Color color); // Crea un cuboide
 
 	public:
 		// CONSTRUCTOR

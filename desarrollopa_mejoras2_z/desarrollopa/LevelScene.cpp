@@ -24,26 +24,14 @@ LevelScene::LevelScene() : GameScene(), board(5, 9, this->GetBoundary().GetX(), 
 	this->createLawn();
 
 	// Creamos un cuboide para el zombie
-	Cuboid* zombieCuboid = new Cuboid();
-	zombieCuboid->SetLength(0.8);
-	zombieCuboid->SetHeight(1.2);
-	zombieCuboid->SetWidth(0.8);
-	zombieCuboid->SetColor(Color(0.5, 0.5, 0.6, 1));
-	this->zombieModel = zombieCuboid;
+	this->zombieModel = createBoxModel(0.8, 1.2, 0.8, Color(0.5, 0.5, 0.6, 1));
+	this->coneZombieModel = createBoxModel(0.8, 1.2, 0.8, Color(0.7, 0.2, 0.2, 1));
 
 	// Creamos un cuboide para la planta
-	Cuboid* plantCuboid = new Cuboid();
-	plantCuboid->SetLength(0.8);
-	plantCuboid->SetHeight(0.8);
-	plantCuboid->SetWidth(0.8);
-	plantCuboid->SetColor(Color(0.3, 0.4, 0.7, 1));
-	this->plantModel = plantCuboid;
+	this->plantModel = createBoxModel(0.8, 0.8, 0.8, Color(0.3, 0.4, 0.7, 1));
 
 	// Creamos un cubo para el proyectil
-	Cube* projectileCube = new Cube();
-	projectileCube->SetSize(0.3);
-	projectileCube->SetColor(Color(0.7, 0.2, 0.2, 1));
-	this->projectileModel = projectileCube;
+	this->projectileModel = createBoxModel(0.3, 0.3, 0.3, Color(0.7, 0.2, 0.2, 1));
 
 	// DEPURACIÓN: un girasol en la fila 2, columna 0
 	Vector3D position = this->board.GetCellPosition(2, 0); // Dónde va
@@ -55,6 +43,15 @@ LevelScene::LevelScene() : GameScene(), board(5, 9, this->GetBoundary().GetX(), 
 	this->board.PlacePlant(sunflower, 2, 0);     //Al tablero: ocupa su casilla
 }
 
+Solid* LevelScene::createBoxModel(float width, float height, float depth, Color color) {
+	Cuboid* cuboid = new Cuboid();
+	cuboid->SetLength(width);
+	cuboid->SetHeight(height);
+	cuboid->SetWidth(depth);
+	cuboid->SetColor(color);
+
+	return cuboid;
+}
 
 // -- DESTRUCTOR
 LevelScene::~LevelScene() {
@@ -72,8 +69,10 @@ LevelScene::~LevelScene() {
 
 	// Eliminamos los modelos
 	delete this->zombieModel;
+	delete this->coneZombieModel;
 	delete this->plantModel;
 	delete this->projectileModel;
+	
 }
 
 // -- CREACIÓN DE TABLERO
@@ -121,14 +120,21 @@ bool LevelScene::HasZombieInRow(int row) {
 	return false;
 }
 
-void LevelScene::spawnZombie() {
-	int row = rand() % this->board.GetRows(); // Elegimos una fila al azar
+void LevelScene::spawnZombie(bool hasCone) {
+	// Por defecto es un zombie normal
+	Solid* model = this->zombieModel;
+	int health = 100;
+
+	if (hasCone) { // Si tiene cono, es un zombie con cono
+		model = this->coneZombieModel;
+		health = 200;
+	}
+	int row = 2;
+	//int row = rand() % this->board.GetRows(); // Elegimos una fila al azar
 	Vector3D position = this->board.GetCellPosition(row, 0); // Colocamos el zombie en la fila elegida
 	position.SetX(this->GetBoundary().GetX()); // Colocamos el zombie a la derecha del tablero
 	position.SetZ(0.5); // Lo colocamos encima de las celdas
-	this->zombies.push_back(new Zombie(this->zombieModel, position, Vector3D(0.8, 1.2, 0.8), 100, 20, row)); // Lo añadimos al vector
-
-	this->zombiesToSpawn--; 
+	this->zombies.push_back(new Zombie(model, position, Vector3D(0.8, 1.2, 0.8), health, 20, row)); // Lo añadimos al vector
 }
 
 Plant* LevelScene::findPlantInFront(Zombie& zombie) {
@@ -137,6 +143,36 @@ Plant* LevelScene::findPlantInFront(Zombie& zombie) {
 	}
 
 	return nullptr; // Sino, ninguna planta choca con un zombie
+}
+
+// -- CONTROL DE OLEADAS
+void LevelScene::startNextWave() {
+	this->currentWave++; // Cambiamos a la siguiente oleada
+	this->wavePoints = 5 + 3 * (this->currentWave - 1); // Los puntos (nivel de dificultad) depende del número de oleada
+	cout << "Wave: " << this->currentWave << "Points:" << this->wavePoints << endl;
+}
+
+void LevelScene::spawnRandomZombie() {
+	bool hasCone = this->wavePoints >= 2 && rand() % 3 == 0; // Solo puede llevar cono si quedan puntos de oleada (cuesta 2); sale 1 de cada 3 veces
+	this->spawnZombie(hasCone);
+
+	if (hasCone) { this->wavePoints -= 2; }
+	else { this->wavePoints -= 1; } // Los zombies normales cuentan un punto de oleada
+
+	this->nextSpawnTime = 150 + rand() % 300; // Intervalo de zombies aleatorio; entre 2.5 y 7.5 segundos
+}
+
+void LevelScene::updateWaves(const float& time) {
+	if (this->wavePoints > 0) { // Quedan zombies por salir
+		this->zombieTimer += time; // Aumenta el contador
+
+		if (this->zombieTimer >= this->nextSpawnTime) { // Si el timer del zombie es mayor al intervalo
+			this->spawnRandomZombie(); // Se añade un zombie
+			this->zombieTimer = 0; // Se reinicia el contador
+		}
+	} else if (this->zombies.empty() && this->currentWave < this->TOTAL_WAVES) { // Si ya no hay zombies pero todavía quedan oleadas
+		this->startNextWave(); // Se inicia la nueva oleada
+	}
 }
 
 // -- MÉTODOS DE ACTUALIZACIÓN Y DIBUJADO
@@ -214,14 +250,7 @@ void LevelScene::Update(const float& time){
 	GameScene::Update(time); // Llamada a la clase base
 
 	// Actualización del plantas, zombies y guisantes
-	if (this->zombiesToSpawn > 0) { // Si quedan zombies por invocar
-		this->zombieTimer += time; // Actualizamos el timer
-		if (this->zombieTimer > this->ZOMBIE_INTERVAL) {
-			this->spawnZombie(); // Añadimos un nuevo zombie
-			this->zombieTimer = 0; // Reiniciamos el contador
-		}
-	}
-
+	this->updateWaves(time); // Actualizamos las oleadas
 	this->updateZombies(time); // Bucle de actualización de los zombies
 
 	for (Plant* plant : this->plants) { // Llamamos al método Render de todas las plantas del vector
@@ -252,7 +281,7 @@ bool LevelScene::hasLost() {
 }
 
 bool LevelScene::hasWon() {
-	return (zombiesToSpawn <= 0 && this->zombies.empty()); // Si ya no hay más zombies por aparecer y no quedan en el tablero, se gana
+	return (this->currentWave >= this->TOTAL_WAVES && this->wavePoints <= 0 && this->zombies.empty()); // Si es la última oleada, ya no hay más zombies por aparecer (no hay más puntos de oleada) y no quedan en el tablero, se gana
 }
 
 void LevelScene::checkGameOver() {

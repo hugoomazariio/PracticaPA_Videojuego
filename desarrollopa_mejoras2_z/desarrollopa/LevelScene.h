@@ -35,6 +35,10 @@ class LevelScene : public GameScene
 		void updateProjectiles(const float& time); // Decide que sucede con cada proyectil
 		void removeDead(); // Elimina lo que ha muerto
 
+		bool hasLost(); // Indica si se ha perdido la partida
+		bool hasWon(); // Indica si se ha ganado la partida
+		void checkGameOver(); // Comprueba las condiciones de victoria y derrota
+
 	public:
 		// CONSTRUCTOR
 		LevelScene();

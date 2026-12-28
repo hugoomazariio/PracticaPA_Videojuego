@@ -83,71 +83,71 @@ C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\de
 C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\GameScene.h(19,30): warning C4553: "==": el resultado de la expresión no se usa. ¿Quiso decir "="?
   (compilando archivo de origen "LevelScene.cpp")
   
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(10,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(11,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(12,25): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(13,41): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(18,25): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(19,25): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(20,24): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(21,40): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(21,35): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(21,30): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(26,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(27,43): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(27,38): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(27,33): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,86): warning C4305: 'argumento': truncamiento de 'double' a 'S'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,86): warning C4305:         with
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,86): warning C4305:         [
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,86): warning C4305:             S=float
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,86): warning C4305:         ]
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,81): warning C4305: 'argumento': truncamiento de 'double' a 'S'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,81): warning C4305:         with
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,81): warning C4305:         [
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,81): warning C4305:             S=float
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,81): warning C4305:         ]
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,76): warning C4305: 'argumento': truncamiento de 'double' a 'S'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,76): warning C4305:         with
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,76): warning C4305:         [
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,76): warning C4305:             S=float
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(34,76): warning C4305:         ]
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(65,19): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(69,36): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(69,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(71,36): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(71,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(71,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,97): warning C4305: 'argumento': truncamiento de 'double' a 'S'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,97): warning C4305:         with
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,97): warning C4305:         [
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,97): warning C4305:             S=float
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,97): warning C4305:         ]
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,92): warning C4305: 'argumento': truncamiento de 'double' a 'S'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,92): warning C4305:         with
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,92): warning C4305:         [
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,92): warning C4305:             S=float
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,92): warning C4305:         ]
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,87): warning C4305: 'argumento': truncamiento de 'double' a 'S'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,87): warning C4305:         with
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,87): warning C4305:         [
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,87): warning C4305:             S=float
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(93,87): warning C4305:         ]
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,85): warning C4305: 'argumento': truncamiento de 'double' a 'S'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,85): warning C4305:         with
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,85): warning C4305:         [
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,85): warning C4305:             S=float
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,85): warning C4305:         ]
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,80): warning C4305: 'argumento': truncamiento de 'double' a 'S'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,80): warning C4305:         with
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,80): warning C4305:         [
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,80): warning C4305:             S=float
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,80): warning C4305:         ]
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,75): warning C4305: 'argumento': truncamiento de 'double' a 'S'
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,75): warning C4305:         with
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,75): warning C4305:         [
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,75): warning C4305:             S=float
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(109,75): warning C4305:         ]
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(28,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(29,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(30,25): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(31,41): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(36,25): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(37,25): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(38,24): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(39,40): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(39,35): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(39,30): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(44,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(45,43): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(45,38): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(45,33): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,86): warning C4305: 'argumento': truncamiento de 'double' a 'S'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,86): warning C4305:         with
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,86): warning C4305:         [
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,86): warning C4305:             S=float
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,86): warning C4305:         ]
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,81): warning C4305: 'argumento': truncamiento de 'double' a 'S'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,81): warning C4305:         with
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,81): warning C4305:         [
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,81): warning C4305:             S=float
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,81): warning C4305:         ]
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,76): warning C4305: 'argumento': truncamiento de 'double' a 'S'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,76): warning C4305:         with
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,76): warning C4305:         [
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,76): warning C4305:             S=float
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(52,76): warning C4305:         ]
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(86,19): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(90,36): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(90,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(92,36): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(92,31): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(92,26): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,97): warning C4305: 'argumento': truncamiento de 'double' a 'S'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,97): warning C4305:         with
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,97): warning C4305:         [
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,97): warning C4305:             S=float
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,97): warning C4305:         ]
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,92): warning C4305: 'argumento': truncamiento de 'double' a 'S'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,92): warning C4305:         with
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,92): warning C4305:         [
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,92): warning C4305:             S=float
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,92): warning C4305:         ]
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,87): warning C4305: 'argumento': truncamiento de 'double' a 'S'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,87): warning C4305:         with
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,87): warning C4305:         [
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,87): warning C4305:             S=float
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(115,87): warning C4305:         ]
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,85): warning C4305: 'argumento': truncamiento de 'double' a 'S'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,85): warning C4305:         with
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,85): warning C4305:         [
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,85): warning C4305:             S=float
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,85): warning C4305:         ]
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,80): warning C4305: 'argumento': truncamiento de 'double' a 'S'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,80): warning C4305:         with
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,80): warning C4305:         [
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,80): warning C4305:             S=float
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,80): warning C4305:         ]
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,75): warning C4305: 'argumento': truncamiento de 'double' a 'S'
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,75): warning C4305:         with
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,75): warning C4305:         [
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,75): warning C4305:             S=float
+C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\LevelScene.cpp(131,75): warning C4305:         ]
   ProducerPlant.cpp
 C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
   (compilando archivo de origen "ProducerPlant.cpp")

@@ -1,7 +1,47 @@
 #include "LevelScene.h"
+#include "ProducerPlant.h"
 
 LevelScene::LevelScene() : GameScene(), board(5, 9, this->GetBoundary().GetX(), this->GetBoundary().GetY()) {
 	this->createLawn();
+
+	// Creamos un cuboide para el zombie
+	Cuboid* zombieCuboid = new Cuboid();
+	zombieCuboid->SetLength(0.8);
+	zombieCuboid->SetHeight(1.2);
+	zombieCuboid->SetWidth(0.8);
+	zombieCuboid->SetColor(Color(0.5, 0.5, 0.6, 1));
+	this->zombieModel = zombieCuboid;
+
+	// Creamos un cuboide para la planta
+	Cuboid* plantCuboid = new Cuboid();
+	plantCuboid->SetLength(0.8);
+	plantCuboid->SetHeight(0.8);
+	plantCuboid->SetWidth(0.8);
+	plantCuboid->SetColor(Color(0.3, 0.4, 0.7, 1));
+	this->plantModel = plantCuboid;
+
+	// DEPURACIÓN: un girasol en la fila 2, columna 0
+	Vector3D position = this->board.GetCellPosition(2, 0); // 1. Dónde va
+	position.SetZ(0.5);
+
+	Plant* sunflower = new ProducerPlant(this->plantModel, position, Vector3D(0.8, 0.8, 0.8), 100, 50, 2, 0, 25, 300); // 2. La creamos
+
+	this->plants.push_back(sunflower);           // 3. A la lista: se dibuja y actúa
+	this->board.PlacePlant(sunflower, 2, 0);     // 4. Al tablero: ocupa su casilla
+}
+
+LevelScene::~LevelScene() {
+	for (Zombie* zombie : this->zombies) { // Eliminamos todos los zombies del vector
+		delete zombie;
+	}
+
+	for (Plant* plant : this->plants) { // Eliminamos todos los zombies del vector
+		delete plant;
+	}
+
+	// Eliminamos los vectores
+	delete this->zombieModel;
+	delete this->plantModel;
 }
 
 void LevelScene::createLawn() {
@@ -38,13 +78,26 @@ bool LevelScene::SpendSuns(int cost) {
 
 void LevelScene::spawnZombie() {
 	int row = rand() % this->board.GetRows(); // Elegimos una fila al azar
-	cout << "Sale un zombie en la fila " << row << endl;
+	
+	Vector3D position = this->board.GetCellPosition(row, 0); // Colocamos el zombie en la fila elegida
+	position.SetX(this->GetBoundary().GetX()); // Colocamos el zombie a la derecha del tablero
+	position.SetZ(0.5); // Lo colocamos encima de las celdas
+	this->zombies.push_back(new Zombie(this->zombieModel, position, Vector3D(0.8, 1.2, 0.8), 100, 20, row)); // Lo añadimos al vector
+
 	this->zombiesToSpawn--; 
 }
 
 void LevelScene::Render(){
 	GameScene::Render(); // Llamada a la clase base
+
 	// Dibujado de plantas, zombies y guisantes
+	for (Zombie* zombie : this->zombies) { // Llamamos al método Render de todos los zombies del vector
+		zombie->Render();
+	}
+
+	for (Plant* plant : this->plants) { // Llamamos al método Render de todas las plantas del vector
+		plant->Render();
+	}
 }
 
 void LevelScene::Update(const float& time){
@@ -57,5 +110,13 @@ void LevelScene::Update(const float& time){
 			this->spawnZombie(); // Añadimos un nuevo zombie
 			this->zombieTimer = 0; // Reiniciamos el contador
 		}
+	}
+
+	for (Zombie* zombie : this->zombies) { // Llamamos al método Update de todos los zombies del vector
+		zombie->Update(time, this->GetGravity());
+	}
+
+	for (Plant* plant : this->plants) { // Llamamos al método Render de todas las plantas del vector
+		plant->Act(*this, time);
 	}
 }

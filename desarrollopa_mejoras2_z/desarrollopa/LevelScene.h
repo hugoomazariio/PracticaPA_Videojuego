@@ -1,6 +1,10 @@
 #pragma once
 #include "GameScene.h"
 #include "Board.h"
+#include "GameEntity.h"
+#include "Zombie.h"
+#include "Plant.h"
+#include <vector>
 
 // Clase que describe la pantalla del nivel de juego. Hereda de GameScene
 class LevelScene : public GameScene
@@ -11,17 +15,25 @@ class LevelScene : public GameScene
 		Board board; // La escena de juego tiene un tablero
 
 		// Elementos de juego
+		vector<Plant*> plants; // Vector de plantas en el nivel
+		vector<Zombie*> zombies; // Vector de zombies en el nivel
+		Solid* zombieModel; // modelo del zombie; el mismo para todos
+		Solid* plantModel; // modelo de la planta
 		int suns = 150; // Cantidad de soles
 
 		float zombieTimer = 0; // Contador para el Update 
 		int zombiesToSpawn = 10; // Zombies que quedan por salir para ganar la partida
 
+		// Métodos
 		void createLawn(); // Crea las casillas del cesped
 		void spawnZombie(); // Añade un zombie al tablero de juego
 
 	public:
 		// CONSTRUCTOR
 		LevelScene();
+
+		// DESTRUCTOR
+		~LevelScene();
 
 		// GETTERS
 		inline int GetSuns() { return this->suns; }

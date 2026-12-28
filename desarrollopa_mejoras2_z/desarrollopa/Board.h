@@ -1,11 +1,10 @@
 #pragma once
 #include "Vector3D.h"
 #include <vector>
-//DEPURACIÓN #include "Plant.h"
+#include "Plant.h"
 
 using namespace std;
 
-class Plant;
 
 // Clase que describe el tablero de juego
 class Board

@@ -19,7 +19,6 @@ public:
 };
 
 
-
 // -- CONSTRUCTOR
 LevelScene::LevelScene() : GameScene(), board(5, 9, this->GetBoundary().GetX(), this->GetBoundary().GetY()) {
 	this->createLawn();
@@ -28,29 +27,17 @@ LevelScene::LevelScene() : GameScene(), board(5, 9, this->GetBoundary().GetX(), 
 	this->zombieModel = createBoxModel(0.8, 1.2, 0.8, Color(0.5, 0.5, 0.6, 1));
 	this->coneZombieModel = createBoxModel(0.8, 1.2, 0.8, Color(0.7, 0.2, 0.2, 1));
 
-	// Creamos un cuboide para la planta
-	this->plantModel = createBoxModel(0.8, 0.8, 0.8, Color(0.3, 0.4, 0.7, 1));
+	// Creamos un cuboide para la plantas
+	this->sunflowerModel = createBoxModel(0.8, 0.8, 0.8, Color(0.5, 0.6, 0.7, 1));
+	this->shooterModel = createBoxModel(0.8, 0.8, 0.8, Color(0.3, 0.7, 0.3, 1));
+	this->wallModel = createBoxModel(0.8, 0.8, 0.8, Color(0.6, 0.5, 0.5, 1));
 
-	// Creamos un cubo para el proyectil
+	// Creamos un cuboide para el proyectil
 	this->projectileModel = createBoxModel(0.3, 0.3, 0.3, Color(0.7, 0.2, 0.2, 1));
 
-	// DEPURACIÓN: un girasol en la fila 2, columna 0
-	Vector3D position = this->board.GetCellPosition(2, 0); // Dónde va
-	position.SetZ(0.5);
-
-	Plant* sunflower = new ProducerPlant(this->plantModel, position, Vector3D(0.8, 0.8, 0.8), 100, 50, 2, 0, 25, 300); //La creamos
-
-	this->plants.push_back(sunflower);           //A la lista: se dibuja y actúa
-	this->board.PlacePlant(sunflower, 2, 0);     //Al tablero: ocupa su casilla
-
-	// DEPURACIÓN: un lanzaguisantes en la fila 2, columna 1
-	Vector3D shooterPosition = this->board.GetCellPosition(2, 1); // Dónde va
-	shooterPosition.SetZ(0.5);
-
-	Plant* shooter = new ShooterPlant(this->plantModel, shooterPosition, Vector3D(0.8, 0.8, 0.8), 100, 100, 2, 1, 20, 90); //La creamos
-
-	this->plants.push_back(shooter);           //A la lista: se dibuja y actúa
-	this->board.PlacePlant(shooter, 2, 1);     //Al tablero: ocupa su casilla
+	// Creamos un cuboide para el cursor
+	this->cursorModel = createBoxModel(1.4, 1.2, 0.1, Color(1, 1, 0.3, 0.5));
+	this->cursor = new PlayerCursor(this->cursorModel, this->board);
 }
 
 Solid* LevelScene::createBoxModel(float width, float height, float depth, Color color) {
@@ -68,20 +55,22 @@ LevelScene::~LevelScene() {
 	for (Zombie* zombie : this->zombies) { // Eliminamos todos los zombies del vector
 		delete zombie;
 	}
-
 	for (Plant* plant : this->plants) { // Ídem para los zombies
 		delete plant;
 	}
-
 	for (Projectile* projectile : this->projectiles) { // Ídem para los proyectiles
 		delete projectile;
 	}
+	delete cursor;
 
 	// Eliminamos los modelos
 	delete this->zombieModel;
 	delete this->coneZombieModel;
-	delete this->plantModel;
+	delete this->sunflowerModel;
+	delete this->shooterModel;
+	delete this->wallModel;
 	delete this->projectileModel;
+	delete this->cursorModel;
 	
 }
 
@@ -123,6 +112,47 @@ void LevelScene::AddProjectile(Vector3D position, int damage, int row) {
 	this->projectiles.push_back(new Projectile(this->projectileModel, position, Vector3D(0.3, 0.3, 0.3), damage, row));
 }
 
+void LevelScene::placeSelectedPlant()
+{
+	// Guardamos la celda
+	int row = this->cursor->GetRow();
+	int column = this->cursor->GetColumn();
+
+	// Si la celda no está vacía, no hacemos nada
+	if (!this->board.IsCellFree(row, column)) { return; }
+
+	// Creamos la planta a colocar
+	Plant* plant = this->createPlant(this->cursor->GetSelectedPlant(), row, column);
+
+	// Si hay suficientes soles, se coloca la planta
+	if (this->SpendSuns(plant->GetCost()))
+	{
+		this->plants.push_back(plant);
+		this->board.PlacePlant(plant, row, column);
+	}
+	else
+	{
+		delete plant; // no hay soles suficientes
+	}
+}
+
+Plant* LevelScene::createPlant(PlantType type, int row, int column)
+{
+	Vector3D position = this->board.GetCellPosition(row, column);
+	position.SetZ(0.5);
+	Vector3D size(0.8, 0.8, 0.8);
+
+	if (type == PlantType::Sunflower) { // Girasol
+		return new ProducerPlant(this->sunflowerModel, position, size, 100, 50, row, column, 25, 300);
+	} else if (type == PlantType::Shooter) { // Lanzaguisantes
+		return new ShooterPlant(this->shooterModel, position, size, 100, 100, row, column, 20, 90);
+	} else { // Nuez
+		return new Plant(this->wallModel, position, size, 400, 50, row, column);
+	}
+	
+}
+
+
 bool LevelScene::HasZombieInRow(int row) {
 	for (Zombie* zombie : this->zombies) {
 		if (zombie->GetRow() == row) { return true; } // Si la fila del proyectil coincide con la fila de un zombie, pueden colisionar
@@ -139,8 +169,7 @@ void LevelScene::spawnZombie(bool hasCone) {
 		model = this->coneZombieModel;
 		health = 200;
 	}
-	int row = 2;
-	//int row = rand() % this->board.GetRows(); // Elegimos una fila al azar
+	int row = rand() % this->board.GetRows(); // Elegimos una fila al azar
 	Vector3D position = this->board.GetCellPosition(row, 0); // Colocamos el zombie en la fila elegida
 	position.SetX(this->GetBoundary().GetX()); // Colocamos el zombie a la derecha del tablero
 	position.SetZ(0.5); // Lo colocamos encima de las celdas
@@ -242,6 +271,9 @@ void LevelScene::removeDead() {
 void LevelScene::Render(){
 	GameScene::Render(); // Llamada a la clase base
 
+	// Dibujado del cursor
+	this->cursor->Render();
+
 	// Dibujado de plantas, zombies y guisantes
 	for (Zombie* zombie : this->zombies) { // Llamamos al método Render de todos los zombies del vector
 		zombie->Render();
@@ -275,11 +307,12 @@ void LevelScene::Update(const float& time){
 
 // -- LÓGICA DE TECLADO
 void LevelScene::ProcessKeyPressed(unsigned char key, int px, int py) {
-	if(key == 'G' || key == 'g') {
-		Vector3D position = this->board.GetCellPosition(2, 0);
-		position.SetZ(0.5);
-		this->AddProjectile(position, 20, 2);
+	if(key == ' ') { // Con el espacio se coloca una nueva planta
+		this->placeSelectedPlant();
 	}
+
+	// Llamada a la lógica de teclado del cursor
+	this->cursor->ProcessKeyPressed(key, this->board);
 }
 
 // -- LÓGICA DE VICTORIA Y DERROTA

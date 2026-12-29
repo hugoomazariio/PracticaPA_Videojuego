@@ -32,8 +32,8 @@ class Board
 		}
 
 		// GETTERS
-		inline int GetRows() { return this->nRows; }
-		inline int GetColumns() { return this->nColumns; }
+		inline int GetRows() const { return this->nRows; }
+		inline int GetColumns() const { return this->nColumns; }
 		inline float GetCellWidth() const { return this->cellWidth; }
 		inline float GetCellHeight() const { return this->cellHeight; }
 				

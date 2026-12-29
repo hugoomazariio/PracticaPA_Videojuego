@@ -5,6 +5,7 @@
 #include "Zombie.h"
 #include "Plant.h"
 #include "Projectile.h"
+#include "PlayerCursor.h"
 #include <vector>
 
 // Clase que describe la pantalla del nivel de juego. Hereda de GameScene
@@ -22,15 +23,20 @@ class LevelScene : public GameScene
 		Solid* zombieModel; // modelo del zombie normal
 		Solid* coneZombieModel; // Modelo de zombie con cono
 		Solid* projectileModel; // modelo de proyectil
-		Solid* plantModel; // modelo de la planta
-		int suns = 150; // Cantidad de soles
-
+		Solid* sunflowerModel; // modelo de la planta girasol
+		Solid* shooterModel; // modelo de la planta lanzaguisantes
+		Solid* wallModel; // modelo de la planta nuez
 		float zombieTimer = 0; // Contador para el Update 
+		int suns = 150; // Cantidad de soles
 
 		// Control de oleadas
 		int currentWave = 0; // Oleada actual
 		int wavePoints = 0; // Puntos que determinan la dificultad de la oleada
 		float nextSpawnTime = 300; // Cuanto falta para el siguiente zombie
+
+		// Manejo de teclado
+		PlayerCursor* cursor;
+		Solid* cursorModel;
 
 		// Métodos
 		void createLawn(); // Crea las casillas del cesped
@@ -49,6 +55,9 @@ class LevelScene : public GameScene
 		void updateWaves(const float& time); // Actualización de la oleada
 
 		Solid* createBoxModel(float width, float height, float depth, Color color); // Crea un cuboide
+
+		Plant* createPlant(PlantType type, int row, int column); // fabrica la planta elegida
+		void placeSelectedPlant();
 
 	public:
 		// CONSTRUCTOR

@@ -1,5 +1,6 @@
 #include "LevelScene.h"
 #include "ProducerPlant.h"
+#include "ShooterPlant.h"
 #include "Cube.h"
 
 #include "Text.h"
@@ -41,6 +42,15 @@ LevelScene::LevelScene() : GameScene(), board(5, 9, this->GetBoundary().GetX(), 
 
 	this->plants.push_back(sunflower);           //A la lista: se dibuja y actúa
 	this->board.PlacePlant(sunflower, 2, 0);     //Al tablero: ocupa su casilla
+
+	// DEPURACIÓN: un lanzaguisantes en la fila 2, columna 1
+	Vector3D shooterPosition = this->board.GetCellPosition(2, 1); // Dónde va
+	shooterPosition.SetZ(0.5);
+
+	Plant* shooter = new ShooterPlant(this->plantModel, shooterPosition, Vector3D(0.8, 0.8, 0.8), 100, 100, 2, 1, 20, 90); //La creamos
+
+	this->plants.push_back(shooter);           //A la lista: se dibuja y actúa
+	this->board.PlacePlant(shooter, 2, 1);     //Al tablero: ocupa su casilla
 }
 
 Solid* LevelScene::createBoxModel(float width, float height, float depth, Color color) {

@@ -20,6 +20,11 @@ void PlayerCursor::MoveTo(int newRow, int newColumn, const Board& board) {
 	this->SetPosition(position);
 }
 
+string PlayerCursor::GetSelectedPlantName() const {
+	if (this->selectedPlant == PlantType::Sunflower) { return "Girasol"; }
+	if (this->selectedPlant == PlantType::Shooter) { return "Lanzaguisantes"; }
+	return "Nuez";
+}
 
 void PlayerCursor::ProcessKeyPressed(unsigned char key, const Board& board) {
 	// Controles con WASD

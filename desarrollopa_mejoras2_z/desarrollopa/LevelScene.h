@@ -6,6 +6,7 @@
 #include "Plant.h"
 #include "Projectile.h"
 #include "PlayerCursor.h"
+#include "GameInterface.h"
 #include <vector>
 
 // Clase que describe la pantalla del nivel de juego. Hereda de GameScene
@@ -37,6 +38,9 @@ class LevelScene : public GameScene
 		// Manejo de teclado
 		PlayerCursor* cursor;
 		Solid* cursorModel;
+
+		// Interfaz
+		GameInterface gameInterface; // Interfaz del juego
 
 		// Métodos
 		void createLawn(); // Crea las casillas del cesped

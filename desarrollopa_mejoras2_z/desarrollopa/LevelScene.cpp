@@ -152,7 +152,6 @@ Plant* LevelScene::createPlant(PlantType type, int row, int column)
 	
 }
 
-
 bool LevelScene::HasZombieInRow(int row) {
 	for (Zombie* zombie : this->zombies) {
 		if (zombie->GetRow() == row) { return true; } // Si la fila del proyectil coincide con la fila de un zombie, pueden colisionar
@@ -286,6 +285,8 @@ void LevelScene::Render(){
 	for (Projectile* projectile : this->projectiles) { // Llamamos al método Render de tods los projectiles del vector
 		projectile->Render();
 	}
+	this->gameInterface.Render(); // Renderizado de la interfaz
+
 }
 
 void LevelScene::Update(const float& time){
@@ -300,6 +301,8 @@ void LevelScene::Update(const float& time){
 	}
 	this->updateProjectiles(time);
 	this->removeDead();
+
+	this->gameInterface.Update(this->suns, this->currentWave, this->TOTAL_WAVES, this->cursor->GetSelectedPlantName());
 
 	this->checkGameOver();
 }

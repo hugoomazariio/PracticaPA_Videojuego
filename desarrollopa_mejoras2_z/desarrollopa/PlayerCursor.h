@@ -1,6 +1,7 @@
 #pragma once
 #include "GameEntity.h"
 #include "Board.h"
+#include <string>
 
 // Las plantas que se pueden elegir
 enum class PlantType { Sunflower, Shooter, Wall };
@@ -23,6 +24,7 @@ class PlayerCursor : public GameEntity
 		inline int GetRow() { return this->row; }
 		inline int GetColumn() { return this->column; }
 		inline PlantType GetSelectedPlant() { return this->selectedPlant; }
+		string GetSelectedPlantName() const;
 
 		void ProcessKeyPressed(unsigned char key, const Board& board);
 };

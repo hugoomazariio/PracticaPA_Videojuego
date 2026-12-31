@@ -140,6 +140,7 @@
     <ClCompile Include="FirstPersonCamera.cpp" />
     <ClCompile Include="Game.cpp" />
     <ClCompile Include="GameEntity.cpp" />
+    <ClCompile Include="GameInterface.cpp" />
     <ClCompile Include="GameScene.cpp" />
     <ClCompile Include="LevelScene.cpp" />
     <ClCompile Include="Material.cpp" />
@@ -175,6 +176,7 @@
     <ClInclude Include="FirstPersonCamera.h" />
     <ClInclude Include="Game.h" />
     <ClInclude Include="GameEntity.h" />
+    <ClInclude Include="GameInterface.h" />
     <ClInclude Include="GameScene.h" />
     <ClInclude Include="LevelScene.h" />
     <ClInclude Include="Material.h" />

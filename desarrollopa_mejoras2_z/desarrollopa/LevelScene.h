@@ -58,6 +58,7 @@ class LevelScene : public GameScene
 		void spawnRandomZombie(); // Añade un zombie de tipo aleatorio a la oleada, en función de la dificultad
 		void updateWaves(const float& time); // Actualización de la oleada
 
+		Solid* loadModel(const string& fileName); // Carga un .obj con sus colores
 		Solid* createBoxModel(float width, float height, float depth, Color color); // Crea un cuboide
 
 		Plant* createPlant(PlantType type, int row, int column); // fabrica la planta elegida

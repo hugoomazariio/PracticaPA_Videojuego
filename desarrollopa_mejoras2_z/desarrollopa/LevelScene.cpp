@@ -2,7 +2,7 @@
 #include "ProducerPlant.h"
 #include "ShooterPlant.h"
 #include "Cube.h"
-
+#include "MaterialModelLoader.h"
 #include "Text.h"
 
 // DEPURACION
@@ -28,9 +28,9 @@ LevelScene::LevelScene() : GameScene(), board(5, 9, this->GetBoundary().GetX(), 
 	this->coneZombieModel = createBoxModel(0.8, 1.2, 0.8, Color(0.7, 0.2, 0.2, 1));
 
 	// Creamos un cuboide para la plantas
-	this->sunflowerModel = createBoxModel(0.8, 0.8, 0.8, Color(0.5, 0.6, 0.7, 1));
-	this->shooterModel = createBoxModel(0.8, 0.8, 0.8, Color(0.3, 0.7, 0.3, 1));
-	this->wallModel = createBoxModel(0.8, 0.8, 0.8, Color(0.6, 0.5, 0.5, 1));
+	this->sunflowerModel = loadModel("girasol.obj");
+	this->shooterModel = loadModel("lanzaguisantes.obj");
+	this->wallModel = loadModel("nuez.obj");
 
 	// Creamos un cuboide para el proyectil
 	this->projectileModel = createBoxModel(0.3, 0.3, 0.3, Color(0.7, 0.2, 0.2, 1));
@@ -48,6 +48,13 @@ Solid* LevelScene::createBoxModel(float width, float height, float depth, Color 
 	cuboid->SetColor(color);
 
 	return cuboid;
+}
+
+
+Solid* LevelScene::loadModel(const string& fileName) {
+	MaterialModelLoader loader("../3dModels/");
+	loader.LoadModel("../3dModels/" + fileName);
+	return new MaterialModel(loader.GetMaterialModel());
 }
 
 // -- DESTRUCTOR

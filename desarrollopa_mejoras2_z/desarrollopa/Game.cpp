@@ -1,6 +1,7 @@
 #include "Game.h"
 #include "Board.h"
 #include "LevelScene.h"
+#include "MenuScene.h"
 #include <iostream>
 #include <fstream>
 #include <ctime>
@@ -44,7 +45,7 @@ void Game::Init()
 	cout << "[GAME] Init..." << endl;
 
 	srand((unsigned int)time(nullptr));
-	this->activeScene = new LevelScene();
+	this->activeScene = new MenuScene();
 
 }
 

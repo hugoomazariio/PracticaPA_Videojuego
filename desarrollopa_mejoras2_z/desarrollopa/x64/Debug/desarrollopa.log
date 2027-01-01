@@ -1,11 +1,38 @@
-﻿  GameInterface.cpp
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
-  (compilando archivo de origen "GameInterface.cpp")
+﻿  MenuScene.cpp
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,15): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MenuScene.cpp")
   
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
-  (compilando archivo de origen "GameInterface.cpp")
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MenuScene.cpp")
   
-C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
-  (compilando archivo de origen "GameInterface.cpp")
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Color.h(11,38): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MenuScene.cpp")
   
-  desarrollopa.vcxproj -> C:\Users\paula\Documents\GitHub\PracticaPA_Videojuego\desarrollopa_mejoras2_z\x64\Debug\desarrollopa.exe
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(23,63): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MenuScene.cpp")
+  
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(30,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "MenuScene.cpp")
+  
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(31,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "MenuScene.cpp")
+  
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(33,46): warning C4244: 'return': conversión de 'const int' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "MenuScene.cpp")
+  
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\FirstPersonCamera.h(34,67): warning C4244: '=': conversión de 'const float' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "MenuScene.cpp")
+  
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,28): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MenuScene.cpp")
+  
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\Cuboid.h(14,41): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  (compilando archivo de origen "MenuScene.cpp")
+  
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\GameScene.h(19,30): warning C4553: "==": el resultado de la expresión no se usa. ¿Quiso decir "="?
+  (compilando archivo de origen "MenuScene.cpp")
+  
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MenuScene.cpp(5,42): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MenuScene.cpp(7,44): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\desarrollopa\MenuScene.cpp(10,48): warning C4305: 'argumento': truncamiento de 'double' a 'float'
+  desarrollopa.vcxproj -> D:\_UNIVERSIDAD\2026-2027\ProgramacionAvanzada\PracticaPA_Videojuego\desarrollopa_mejoras2_z\x64\Debug\desarrollopa.exe

@@ -1,21 +1,33 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\",
+  "WorkspaceRootPath": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameInterface.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\GameInterface.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\MenuScene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\MenuScene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameInterface.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\GameInterface.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\MenuScene.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\MenuScene.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameScene.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\GameScene.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameInterface.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\GameInterface.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameInterface.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\GameInterface.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{47C7AF99-0BFC-46F8-A284-53D0BE3B020E}|desarrollopa\\desarrollopa.vcxproj|solutionrelative:desarrollopa\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -26,17 +38,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Game.cpp",
-              "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp",
+              "DocumentMoniker": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp",
               "RelativeDocumentMoniker": "desarrollopa\\Game.cpp",
-              "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp",
+              "ToolTip": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.cpp",
               "RelativeToolTip": "desarrollopa\\Game.cpp",
-              "ViewState": "AgIAAI0AAAAAAAAAAAAAAFIAAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwC4AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-23T16:08:35.896Z",
               "IsPinned": true,
@@ -44,11 +56,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "Game.h",
-              "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h",
+              "DocumentMoniker": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h",
               "RelativeDocumentMoniker": "desarrollopa\\Game.h",
-              "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h",
+              "ToolTip": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\Game.h",
               "RelativeToolTip": "desarrollopa\\Game.h",
               "ViewState": "AgIAABsAAAAAAAAAAAAAACwAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
@@ -61,11 +73,50 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameScene.h",
+              "DocumentMoniker": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameScene.h",
+              "RelativeDocumentMoniker": "desarrollopa\\GameScene.h",
+              "ToolTip": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameScene.h",
+              "RelativeToolTip": "desarrollopa\\GameScene.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2027-01-01T12:14:22.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "MenuScene.cpp",
+              "DocumentMoniker": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\MenuScene.cpp",
+              "RelativeDocumentMoniker": "desarrollopa\\MenuScene.cpp",
+              "ToolTip": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\MenuScene.cpp",
+              "RelativeToolTip": "desarrollopa\\MenuScene.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2027-01-01T12:04:28.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuScene.h",
+              "DocumentMoniker": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\MenuScene.h",
+              "RelativeDocumentMoniker": "desarrollopa\\MenuScene.h",
+              "ToolTip": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\MenuScene.h",
+              "RelativeToolTip": "desarrollopa\\MenuScene.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2027-01-01T12:01:25.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "GameInterface.cpp",
-              "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameInterface.cpp",
+              "DocumentMoniker": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameInterface.cpp",
               "RelativeDocumentMoniker": "desarrollopa\\GameInterface.cpp",
-              "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameInterface.cpp",
+              "ToolTip": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameInterface.cpp",
               "RelativeToolTip": "desarrollopa\\GameInterface.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
@@ -74,16 +125,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "GameInterface.h",
-              "DocumentMoniker": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameInterface.h",
+              "DocumentMoniker": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameInterface.h",
               "RelativeDocumentMoniker": "desarrollopa\\GameInterface.h",
-              "ToolTip": "C:\\Users\\paula\\Documents\\GitHub\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameInterface.h",
+              "ToolTip": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\GameInterface.h",
               "RelativeToolTip": "desarrollopa\\GameInterface.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-31T10:37:56.152Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-31T10:37:56.152Z"
             }
           ]
         }

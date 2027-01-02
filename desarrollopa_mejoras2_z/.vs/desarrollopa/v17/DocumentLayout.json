@@ -59,8 +59,7 @@
               "ViewState": "AgIAABYAAAAAAAAAAAAiwC4AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-23T16:08:35.896Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
@@ -73,8 +72,7 @@
               "ViewState": "AgIAABsAAAAAAAAAAAAAACwAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-23T17:36:13.285Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Bookmark",
@@ -88,7 +86,7 @@
               "RelativeDocumentMoniker": "desarrollopa\\LevelScene.cpp",
               "ToolTip": "D:\\_UNIVERSIDAD\\2026-2027\\ProgramacionAvanzada\\PracticaPA_Videojuego\\desarrollopa_mejoras2_z\\desarrollopa\\LevelScene.cpp",
               "RelativeToolTip": "desarrollopa\\LevelScene.cpp",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADwAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2027-01-01T12:55:55.42Z",
               "EditorCaption": ""
@@ -103,8 +101,7 @@
               "RelativeToolTip": "desarrollopa\\LevelScene.h",
               "ViewState": "AgIAACcAAAAAAAAAAAAAAD0AAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2027-01-01T12:54:17.124Z",
-              "EditorCaption": ""
+              "WhenOpened": "2027-01-01T12:54:17.124Z"
             },
             {
               "$type": "Document",
@@ -116,8 +113,7 @@
               "RelativeToolTip": "desarrollopa\\GameScene.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2027-01-01T12:14:22.287Z",
-              "EditorCaption": ""
+              "WhenOpened": "2027-01-01T12:14:22.287Z"
             },
             {
               "$type": "Document",
@@ -129,8 +125,7 @@
               "RelativeToolTip": "desarrollopa\\MenuScene.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2027-01-01T12:04:28.404Z",
-              "EditorCaption": ""
+              "WhenOpened": "2027-01-01T12:04:28.404Z"
             },
             {
               "$type": "Document",
@@ -142,8 +137,7 @@
               "RelativeToolTip": "desarrollopa\\MenuScene.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2027-01-01T12:01:25.619Z",
-              "EditorCaption": ""
+              "WhenOpened": "2027-01-01T12:01:25.619Z"
             },
             {
               "$type": "Document",
@@ -155,8 +149,7 @@
               "RelativeToolTip": "desarrollopa\\GameInterface.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-31T10:57:18.751Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-31T10:57:18.751Z"
             },
             {
               "$type": "Document",

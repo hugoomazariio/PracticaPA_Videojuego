@@ -1,39 +1,27 @@
 #include "LevelScene.h"
 #include "ProducerPlant.h"
 #include "ShooterPlant.h"
+#include "Zombie.h"
+#include "Projectile.h"
 #include "Cube.h"
 #include "MaterialModelLoader.h"
 #include "Text.h"
-
-// DEPURACION
-class EndScene : public GameScene // DEPURACIÓN: hasta que esté la de P4
-{
-public:
-	EndScene(bool won)
-	{
-		Text* text = new Text(won ? "Has ganado" : "Has perdido");
-		text->SetPosition(Vector3D(5, 4, 0));
-		text->SetColor(Color(0, 0, 0, 1));
-		this->AddGameObject(text);
-	}
-};
-
+#include "EndScene.h"
 
 // -- CONSTRUCTOR
 LevelScene::LevelScene() : GameScene(), board(5, 9, this->GetBoundary().GetX(), this->GetBoundary().GetY()) {
 	this->createLawn();
 
 	// Creamos un cuboide para el zombie
-	this->zombieModel = createBoxModel(0.8, 1.2, 0.8, Color(0.5, 0.5, 0.6, 1));
-	this->coneZombieModel = createBoxModel(0.8, 1.2, 0.8, Color(0.7, 0.2, 0.2, 1));
-
+	this->zombieModel = loadModel("zombieSinCono.obj");
+	this->coneZombieModel = loadModel("zombieConCono.obj");
 	// Creamos un cuboide para la plantas
 	this->sunflowerModel = loadModel("girasol.obj");
 	this->shooterModel = loadModel("lanzaguisantes.obj");
 	this->wallModel = loadModel("nuez.obj");
 
 	// Creamos un cuboide para el proyectil
-	this->projectileModel = createBoxModel(0.3, 0.3, 0.3, Color(0.7, 0.2, 0.2, 1));
+	this->projectileModel = loadModel("guisante.obj");
 
 	// Creamos un cuboide para el cursor
 	this->cursorModel = createBoxModel(1.4, 1.2, 0.1, Color(1, 1, 0.3, 0.5));

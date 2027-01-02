@@ -137,6 +137,7 @@
     <ClCompile Include="Cylinder.cpp" />
     <ClCompile Include="desarrollopa.cpp" />
     <ClCompile Include="Display.cpp" />
+    <ClCompile Include="EndScene.cpp" />
     <ClCompile Include="FirstPersonCamera.cpp" />
     <ClCompile Include="Game.cpp" />
     <ClCompile Include="GameEntity.cpp" />
@@ -174,6 +175,7 @@
     <ClInclude Include="Cuboid.h" />
     <ClInclude Include="Cylinder.h" />
     <ClInclude Include="Display.h" />
+    <ClInclude Include="EndScene.h" />
     <ClInclude Include="FirstPersonCamera.h" />
     <ClInclude Include="Game.h" />
     <ClInclude Include="GameEntity.h" />

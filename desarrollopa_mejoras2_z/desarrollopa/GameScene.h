@@ -16,7 +16,7 @@ class GameScene :
      public:
      // CONSTRUCTOR
          GameScene() : Scene() {
-             this->nextScene == nullptr; // Se inicializa a nulo, porque no se sabe cual va a ser la siguiente escena
+             this->nextScene = nullptr; // Se inicializa a nulo, porque no se sabe cual va a ser la siguiente escena
          }
          
          inline GameScene* GetNextScene() { // Devuelve la escena siguiente
